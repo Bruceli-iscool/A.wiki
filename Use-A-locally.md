@@ -1,0 +1,1 @@
+To use the latest version of A, you have to have python 3.X or later installed. Then you can clone the repo `https://github.com/Bruceli-iscool/A.git` Then run main.py.
